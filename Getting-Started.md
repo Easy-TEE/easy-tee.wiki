@@ -86,7 +86,7 @@ No other files are required to boot the image.
 
 ### 4. Measuring the image
 
-The `latest.efi` file produced by the build command can be reproduced exactly (bit-for-bit) by anyone as long as they have the exact same source repository. Then, by using the [attest command](https://github.com/flashbots/attest), anyone can verify that a deployed instance is running this exact image.
+The `latest.efi` file produced by the build command can be reproduced exactly (bit-for-bit) by anyone as long as they have the exact same source repository. Then, by using the [attest command](https://github.com/easy-tee/attest), anyone can verify that a deployed instance is running this exact image.
 
 ## What's next
 

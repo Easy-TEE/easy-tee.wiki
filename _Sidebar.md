@@ -1,25 +1,21 @@
 **Build system**
 - [Getting Started](./Getting-Started)
-- [Repository Layout](./Repository-Layout)
-- [Build Commands](./Build-Commands)
-- [Build Profiles](./Build-Profiles)
+- [Testing](./Testing)
 
 **Designing an image**
 - [Creating a Module](./Creating-a-Module)
+- [Image Customization](./Image-Customization)
 - [Adding Software](./Adding-Software)
 - [Configuring Systemd Services](./Configuring-Systemd-Services)
-- [Customizing the Kernel](./Customizing-the-Kernel)
+- [Kernel Customization](./Kernel-Customization)
 - [Best Practices](./Best-Practices)
 
-**Verification and attestation**
-- [Reproducibility](./Reproducibility)
-- [Measurement and Attestation](./Measurement-and-Attestation)
-
 **Deployment**
-- [Deployment Guide](./Deployment-Guide)
 - [Deploying to GCP](./Deploying-to-GCP)
 - [Deploying to Azure](./Deploying-to-Azure)
 - [Self-hosted Deployments](./Self-hosted-Deployments)
 
 **Reference**
-- [Debugging and Troubleshooting](./Debugging-and-Troubleshooting)
+- [Repository Layout](./Repository-Layout)
+- [Troubleshooting Reproducibility](./Troubleshooting-Reproducibility)
+- [Fixing Common Issues](./Fixing-Common-Issues) 

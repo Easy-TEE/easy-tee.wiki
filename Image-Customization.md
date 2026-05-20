@@ -20,7 +20,7 @@ Files are copied verbatim along with their permissions, so executable files need
 
 Sometimes, an image will need to be modified in ways other than just adding files. This includes files that need special permissions or ownership, computed file contents, or build-time commands inside the image's filesystem. For these scenarios, mkosi provides hook scripts called "PostInstallation scripts" that run after all the Debian package dependencies have been installed into the image's filesystem.
 
-PostInstallation script can be registered by adding lines like `PostInstallationScripts=modules/example/mkosi.postinst` to the `[Content]` section of a module's `mkosi.conf`. Multiple scripts can be registered with a glob like `PostInstallationScripts=modules/example/mkosi.postinst.d/*`, which runs them in lexicographical order.
+PostInstallation script can be registered by adding lines like `PostInstallationScripts=modules/myproject/mkosi.postinst` to the `[Content]` section of a module's `mkosi.conf`. Multiple scripts can be registered with a glob like `PostInstallationScripts=modules/myproject/mkosi.postinst.d/*`, which runs them in lexicographical order.
 
 For example, the following script writes a metadata file into the image and creates a additional user:
 

@@ -51,7 +51,7 @@ source "$SRCDIR/scripts/build_rust_package.sh"
 
 build_opts=(
     attest                                       # binary name
-    e20308fc87b9dc85e5a59f7d46399d0773b0d6ca     # commit, tag, or branch
+    732adb0eb6418153994963562d507a7e0ba38d25     # commit, tag, or branch
     "https://github.com/easy-tee/attest.git"     # repo URL
     ""                                           # path to pre-built binary (optional)
     prove                                        # cargo features
